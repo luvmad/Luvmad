@@ -17,9 +17,9 @@ Hi, I'm **Madison**, a Lua developer from Spain specializing in **Lua** and **C*
 
 ## 💡 Projects
 
-- [**Flashback**](https://x.com/flashbackfr) - Showcases my Lua skills.
-- [**IceRolePlay.fr**](https://iceroleplay.fr/) - Role-playing server features.
-- [**Discord Community**](https://discord.gg/iceDev) - Join for discussions!
+- [**Flashback**](https://x.com/flashbackfr) 
+- [**IceRolePlay.fr**](https://iceroleplay.fr/) 
+- [**Discord Community**](https://discord.gg/iceDev) 
 
 ---
 
