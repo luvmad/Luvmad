@@ -31,7 +31,6 @@ Hi, I'm **Madison**, a Lua developer from Spain specializing in **Lua** and **C*
 
 ## 📚 Info
 
-- 🔭 Currently working on a **FivemRP** server.
 - 🌱 Learning more about game development.
 
 ---
