@@ -12,7 +12,7 @@
 
 ---
 
-### <img src="https://api.iconify.design/lucide/sparkles.svg?color=%23ff2d95" height="24" align="center"/> Featured
+### <img src="https://api.iconify.design/lucide/sparkles.svg?color=%23ff2d95" height="20"/> Featured
 
 <div align="center">
 
@@ -25,7 +25,7 @@
 
 ---
 
-### <img src="https://api.iconify.design/lucide/layers.svg?color=%23ff2d95" height="24" align="center"/> Stack
+### <img src="https://api.iconify.design/lucide/layers.svg?color=%23ff2d95" height="20"/> Stack
 
 <div align="center">
 
@@ -35,7 +35,7 @@
 
 ---
 
-### <img src="https://api.iconify.design/lucide/chart-column.svg?color=%23ff2d95" height="24" align="center"/> Stats
+### <img src="https://api.iconify.design/lucide/chart-column.svg?color=%23ff2d95" height="20"/> Stats
 
 <div align="center">
 
