@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2d95,100:000000&height=190&section=header&text=Madison&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=luvmad%20·%20developer%20from%20Spain&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2d95,100:000000&height=190&section=header&text=LuvMadison&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=luvmad%20·%20developer%20from%20Spain&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://github.com/luvmad/rampp-releases"><img src="https://img.shields.io/badge/rampp-local%20dev%20stack-ff2d95?style=for-the-badge&logo=rust&logoColor=white&labelColor=000000"/></a>
 
@@ -36,7 +36,7 @@
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=luvmad&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=ff2d95&icon_color=ff2d95&text_color=ffffff" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luvmad&layout=compact&langs_count=8&card_width=320&hide_border=true&bg_color=00000000&title_color=ff2d95&icon_color=ff2d95&text_color=ffffff" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luvmad&layout=compact&langs_count=8&card_width=320&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=ff2d95&text_color=ffffff" />
 
 <img src="https://streak-stats.demolab.com?user=luvmad&hide_border=true&background=00000000&ring=FF2D95&fire=FF2D95&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF2D95&sideLabels=FF2D95&dates=BBBBBB&stroke=333333" />
 
