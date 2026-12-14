@@ -12,20 +12,20 @@
 
 ---
 
-### <img src="https://api.iconify.design/lucide/sparkles.svg?color=%23ff2d95" height="22" align="top"/> Featured
+### <img src="https://api.iconify.design/lucide/sparkles.svg?color=%23ff2d95" height="24" align="center"/> Featured
 
 <div align="center">
 
-<a href="https://github.com/luvmad/rampp-releases"><img src="https://github-readme-stats.vercel.app/api/pin/?username=luvmad&repo=rampp-releases&theme=dark&hide_border=true&bg_color=000000&title_color=ff2d95&icon_color=ff2d95&text_color=ffffff" /></a>
-<a href="https://github.com/luvmad/ObsLite"><img src="https://github-readme-stats.vercel.app/api/pin/?username=luvmad&repo=ObsLite&theme=dark&hide_border=true&bg_color=000000&title_color=ff2d95&icon_color=ff2d95&text_color=ffffff" /></a>
-<a href="https://github.com/luvmad/VANITY-ANTICHEAT-Discontinued-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=luvmad&repo=VANITY-ANTICHEAT-Discontinued-&theme=dark&hide_border=true&bg_color=000000&title_color=ff2d95&icon_color=ff2d95&text_color=ffffff" /></a>
-<a href="https://github.com/luvmad/GTAV-3D-Renderer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=luvmad&repo=GTAV-3D-Renderer&theme=dark&hide_border=true&bg_color=000000&title_color=ff2d95&icon_color=ff2d95&text_color=ffffff" /></a>
+<a href="https://github.com/luvmad/rampp-releases"><img src="https://github-readme-stats.vercel.app/api/pin/?username=luvmad&repo=rampp-releases&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=ff2d95&text_color=ffffff&description_lines_count=3" /></a>
+<a href="https://github.com/luvmad/ObsLite"><img src="https://github-readme-stats.vercel.app/api/pin/?username=luvmad&repo=ObsLite&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=ff2d95&text_color=ffffff&description_lines_count=3" /></a>
+<a href="https://github.com/luvmad/VANITY-ANTICHEAT-Discontinued-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=luvmad&repo=VANITY-ANTICHEAT-Discontinued-&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=ff2d95&text_color=ffffff&description_lines_count=3" /></a>
+<a href="https://github.com/luvmad/GTAV-3D-Renderer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=luvmad&repo=GTAV-3D-Renderer&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=ff2d95&text_color=ffffff&description_lines_count=3" /></a>
 
 </div>
 
 ---
 
-### <img src="https://api.iconify.design/lucide/layers.svg?color=%23ff2d95" height="22" align="top"/> Stack
+### <img src="https://api.iconify.design/lucide/layers.svg?color=%23ff2d95" height="24" align="center"/> Stack
 
 <div align="center">
 
@@ -35,14 +35,14 @@
 
 ---
 
-### <img src="https://api.iconify.design/lucide/chart-column.svg?color=%23ff2d95" height="22" align="top"/> Stats
+### <img src="https://api.iconify.design/lucide/chart-column.svg?color=%23ff2d95" height="24" align="center"/> Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=luvmad&show_icons=true&include_all_commits=true&count_private=true&theme=dark&hide_border=true&bg_color=000000&title_color=ff2d95&icon_color=ff2d95&text_color=ffffff" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luvmad&layout=compact&langs_count=8&theme=dark&hide_border=true&bg_color=000000&title_color=ff2d95&icon_color=ff2d95&text_color=ffffff" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=luvmad&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=ff2d95&icon_color=ff2d95&text_color=ffffff" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luvmad&layout=compact&langs_count=8&card_width=320&hide_border=true&bg_color=00000000&title_color=ff2d95&icon_color=ff2d95&text_color=ffffff" />
 
-<img src="https://streak-stats.demolab.com?user=luvmad&hide_border=true&background=000000&ring=FF2D95&fire=FF2D95&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF2D95&sideLabels=FF2D95&dates=BBBBBB&stroke=333333" />
+<img src="https://streak-stats.demolab.com?user=luvmad&hide_border=true&background=00000000&ring=FF2D95&fire=FF2D95&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF2D95&sideLabels=FF2D95&dates=BBBBBB&stroke=333333" />
 
 </div>
 
