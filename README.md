@@ -52,7 +52,7 @@
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=luvmad&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true&bg_color=0d1117" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luvmad&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0d1117" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=luvmad&bg_color=0d1117&color=b57bff&line=7e14ff&point=ff2d95&area=true&hide_border=true" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=luvmad&theme=radical&hide_border=true&background=0d1117" />
 
 </div>
 
