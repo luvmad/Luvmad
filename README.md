@@ -2,10 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2d95,100:000000&height=190&section=header&text=Madison&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=luvmad%20·%20developer%20from%20Spain&descAlignY=58&descSize=18" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=FF2D95&center=true&vCenter=true&width=560&lines=TypeScript+%C2%B7+Cloudflare+Workers;VR+enjoyer" alt="typing"/></a>
-
-<br/>
-
 <a href="https://github.com/luvmad/rampp-releases"><img src="https://img.shields.io/badge/rampp-local%20dev%20stack-ff2d95?style=for-the-badge&logo=rust&logoColor=white&labelColor=000000"/></a>
 
 </div>
