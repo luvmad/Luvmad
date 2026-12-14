@@ -13,9 +13,7 @@
 <div align="center">
 
 <a href="https://github.com/luvmad/rampp-releases"><img src="https://github-readme-stats.vercel.app/api/pin/?username=luvmad&repo=rampp-releases&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=ff2d95&text_color=ffffff&description_lines_count=3" /></a>
-<a href="https://github.com/luvmad/ObsLite"><img src="https://github-readme-stats.vercel.app/api/pin/?username=luvmad&repo=ObsLite&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=ff2d95&text_color=ffffff&description_lines_count=3" /></a>
 <a href="https://github.com/luvmad/VANITY-ANTICHEAT-Discontinued-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=luvmad&repo=VANITY-ANTICHEAT-Discontinued-&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=ff2d95&text_color=ffffff&description_lines_count=3" /></a>
-<a href="https://github.com/luvmad/GTAV-3D-Renderer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=luvmad&repo=GTAV-3D-Renderer&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=ff2d95&text_color=ffffff&description_lines_count=3" /></a>
 
 </div>
 
